@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta author="sondo">
+    <meta keywords="lab02">
+    <title>CWA Help Desk Appointment</title>
+</head>
+<body>
+    <img src="img/swin_logo.png" alt="blank">
+    <h1>CWA Help Desk Appointment</h1>
+    <p>The Help Desk is located in ATC620. Open 10:30 to 19:00 Monday to Friday</p>
+    <p>Check Blackboard for when CWA tutors will be there.</p>
+    <form method="post" action="http://mercury.swin.edu.au/it000000/formtest.php">
+        <fieldset>
+            <legend>Students details</legend>
+            <p><label for="StudentID">Student ID</label>
+			<input required type="text" name="StudentID" id="studentid" minlength="7" maxlength="10" size="12"></p>
+            <p><label for="GivenName">Given name</label>
+			<input required type="text" name="GivenName" id="givename" maxlength="15" size="12" pattern="[A-Za-z]+" title="Letters only"></p>
+            <p><label for="FamilyName">Family name</label>
+			<input required type="text" name="FamilyName" id="familyname" maxlength="15" size="12" pattern="[A-Za-z]+" title="Letters only"></p>
+        </fieldset>
+        <fieldset>
+            <legend>Your unit</legend>
+            <p><label for="COS10011">COS10011</label>
+			<input required type="radio" id="COS10011" name="courseID" value="COS10011">
+            <label for="COS60004">COS60004</label>
+			<input type="radio" id="COS60004" name="courseID" value="COS60004">
+            <label for="COS60007">COS60007</label>
+			<input type="radio" id="COS60007" name="courseID" value="COS60007"></p>
+
+            <p><label for="tutor">Your Tutor</label>
+			<select required name="tutor" id="tutor">
+                <option value="">Please select a tutor</option>
+				<option value="Max">Max</option>
+				<option value="Terry">Terry</option>
+				<option value="Albert">Albert</option>
+				<option value="Benjamin">Benjamin</option>
+				<option value="Kyle">Kyle</option>
+				<option value="Alex">Alex</option>
+				<option value="other">Other</option>
+			</select></p>
+        </fieldset>
+        <fieldset>
+            <legend>Issue</legend>
+            <p><label for="issue">HTML</label>
+			<input checked type="checkbox" id="html" name="issues[]" value="html">
+
+            <label for="issue">CSS</label>
+			<input type="checkbox" id="css" name="issues[]" value="css">
+
+            <label for="issue">Javascript</label>
+			<input type="checkbox" id="java" name="issues[]" value="java">
+
+            <label for="issue">PHP</label>
+			<input type="checkbox" id="php" name="issues[]" value="php">
+
+            <label for="issue">MySQL</label>
+			<input type="checkbox" id="sql" name="issues[]" value="sql">
+            </p>
+
+            <p><label for="descriptions">Description of Issue</label></p>
+			<p><textarea id="descriptions" name="descriptions" rows="4" cols="40" placeholder="Write description of your problem here..."></textarea></p>
+        </fieldset>
+        <fieldset>
+            <legend>Prefered Date/Time</legend>
+            <p><label for="dob">Date of Birth</label>
+			<input type="date" name="dob" id="dob"></p>
+
+            <p><label for="time">Time</label>
+            <input type="time" name="time" id="time"></p>
+        </fieldset>
+        <button type="submit" value="Booking">Book</button>
+        <button type="reset" value="Reset">Reset form</button>
+    </form>
+</body>
+</html>
